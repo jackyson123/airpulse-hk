@@ -48,3 +48,5 @@ debug-hydration.mjs
 dump-client.mjs
 
 docs-shot.mjs
+
+live-check.mjs
